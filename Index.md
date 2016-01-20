@@ -4,6 +4,13 @@ Bonjour et bienvenu sur le Wiki de notre projet: Partinizer !
 
 ## Description
 
+Ce projet mené est mené par 4 étudiants:
+
+- Aurélien Rousseau
+- Teo Brisse
+- Vincent Margerin
+- Cyril Ferlicot
+
 TODO
 
 ## Rapports hebdomadaires
@@ -13,3 +20,4 @@ TODO
 ## Documentation
 
 TODO
+
