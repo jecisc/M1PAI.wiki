@@ -1,4 +1,4 @@
-# Séance 1 - 13 Janvier
+# Séance 2 - 14 Janvier
 
 Durant cette séance tous les membres de l'équipe ont proposés un projet qui leur tenaient à cœur. 
 
