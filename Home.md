@@ -11,6 +11,8 @@ Ce projet mené est mené par 4 étudiants:
 - Vincent Margerin
 - Cyril Ferlicot
 
+[**Cahier des charges:** ](https://docs.google.com/document/d/1W6aI_wJUDrf2tDQTiWAicjd1UCLyYPB5OsbMooYN9Ug)
+
 TODO
 
 ## Rapports hebdomadaires
