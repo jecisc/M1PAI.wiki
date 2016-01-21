@@ -19,6 +19,7 @@ TODO
 
 - [Séance 1: Création du groupe](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-1)
 - [Séance 2: Réflexion sur le projet](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-2)
+- [Séance 3: Cahier des charges](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-3)
 
 ## Documentation
 
