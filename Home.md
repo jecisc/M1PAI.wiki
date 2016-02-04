@@ -11,15 +11,26 @@ Ce projet mené est mené par 4 étudiants:
 - Vincent Margerin
 - Cyril Ferlicot
 
+## Ressources
+
 [**Cahier des charges** ](https://docs.google.com/document/d/1W6aI_wJUDrf2tDQTiWAicjd1UCLyYPB5OsbMooYN9Ug)
 
-TODO
+[**Dossier de spécifications**](https://docs.google.com/document/d/1PtqKc91I-Lz1WAALd6UIUO_30acu73gmZIdMyOuzP94)
+
+[**Maquette balsamique**](https://drive.google.com/file/d/0B0zQWELGNgRvcGowM0VFT0FGdTQ/view?usp=sharing)
+
+[**Estimation de charge**](https://docs.google.com/spreadsheets/d/1UtUKVSdC6YJxL7NcOrlvhK6AbTokz4-9IE7etfKncGc)
+
+[**Découpage en module**](https://docs.google.com/document/d/1KLayEOaWRrrA8Jk4JlTVi3wnwCrqRBikiAk5sOct1Ts)
+
+[**Macroplanning (gantt project)**](https://drive.google.com/file/d/0B3XjZrlPqHWDazdfOEFTLWtCcW8/view?usp=sharing)
 
 ## Rapports hebdomadaires
 
 - [Séance 1: Création du groupe](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-1)
 - [Séance 2: Réflexion sur le projet](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-2)
 - [Séance 3: Cahier des charges](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-3)
+- [Séance 4: Dossier de spécifications](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-4)
 
 ## Documentation
 
