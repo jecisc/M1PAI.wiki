@@ -25,6 +25,10 @@ Ce projet mené est mené par 4 étudiants:
 
 [**Macroplanning (gantt project)**](https://drive.google.com/file/d/0B3XjZrlPqHWDazdfOEFTLWtCcW8/view?usp=sharing)
 
+[**Modelisation BDD**](https://github.com/jecisc/M1PAI/blob/master/ressources/rendu1/bdd.png)
+
+[**Architecture**](https://github.com/jecisc/M1PAI/blob/master/ressources/rendu1/archi.png)
+
 ## Rapports hebdomadaires
 
 - [Séance 1: Création du groupe](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-1)
