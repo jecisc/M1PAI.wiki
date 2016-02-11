@@ -17,11 +17,11 @@ Ce projet mené est mené par 4 étudiants:
 
 [**Dossier de spécifications**](https://docs.google.com/document/d/1PtqKc91I-Lz1WAALd6UIUO_30acu73gmZIdMyOuzP94)
 
-[**Maquette balsamique**](https://drive.google.com/file/d/0B0zQWELGNgRvcGowM0VFT0FGdTQ/view?usp=sharing)
+[**Maquette balsamiq**](https://drive.google.com/file/d/0B0zQWELGNgRvcGowM0VFT0FGdTQ/view?usp=sharing) [(Version PDF)](https://drive.google.com/drive/folders/0B0zQWELGNgRvVGVOUk5zcDgxS2s)
 
 [**Estimation de charge**](https://docs.google.com/spreadsheets/d/1UtUKVSdC6YJxL7NcOrlvhK6AbTokz4-9IE7etfKncGc)
 
-[**Découpage en module**](https://docs.google.com/document/d/1KLayEOaWRrrA8Jk4JlTVi3wnwCrqRBikiAk5sOct1Ts)
+[**Découpage en module**](https://docs.google.com/document/d/1KLayEOaWRrrA8Jk4JlTVi3wnwCrqRBikiAk5sOct1Ts) 
 
 [**Macroplanning (gantt project)**](https://drive.google.com/file/d/0B3XjZrlPqHWDazdfOEFTLWtCcW8/view?usp=sharing)
 
