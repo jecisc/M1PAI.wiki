@@ -17,7 +17,7 @@ Ce projet mené est mené par 4 étudiants:
 
 [**Dossier de spécifications**](https://docs.google.com/document/d/1PtqKc91I-Lz1WAALd6UIUO_30acu73gmZIdMyOuzP94)
 
-[**Maquette balsamiq**](https://drive.google.com/file/d/0B0zQWELGNgRvcGowM0VFT0FGdTQ/view?usp=sharing) [(Version PDF)](https://drive.google.com/drive/folders/0B0zQWELGNgRvVGVOUk5zcDgxS2s)
+[**Maquette balsamiq**](https://drive.google.com/file/d/0B0zQWELGNgRvcGowM0VFT0FGdTQ/view?usp=sharing) [(Version PDF)](https://drive.google.com/file/d/0B9hg6pSnBUZDZFE5Y0ljN1cwM0k/view?usp=sharing)
 
 [**Estimation de charge**](https://docs.google.com/spreadsheets/d/1UtUKVSdC6YJxL7NcOrlvhK6AbTokz4-9IE7etfKncGc)
 
