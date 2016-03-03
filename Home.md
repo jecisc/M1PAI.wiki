@@ -29,7 +29,7 @@ Ce projet mené est mené par 4 étudiants:
 
 [**Architecture**](https://github.com/jecisc/M1PAI/blob/master/ressources/rendu1/archi.png)
 
-[**Monter en compétence**](https://github.com/jecisc/M1PAI/wiki/Monter-comp%C3%A9tence)
+[**Cahier des charges** ](https://docs.google.com/document/d/1W6aI_wJUDrf2tDQTiWAicjd1UCLyYPB5OsbMooYN9Ug)
 
 ## Rapports hebdomadaires
 
@@ -40,5 +40,5 @@ Ce projet mené est mené par 4 étudiants:
 
 ## Documentation
 
-[**Cahier des charges** ](https://docs.google.com/document/d/1W6aI_wJUDrf2tDQTiWAicjd1UCLyYPB5OsbMooYN9Ug)
+[**Monter en compétence**](https://github.com/jecisc/M1PAI/wiki/Monter-comp%C3%A9tence)
 
