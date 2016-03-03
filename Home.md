@@ -29,6 +29,8 @@ Ce projet mené est mené par 4 étudiants:
 
 [**Architecture**](https://github.com/jecisc/M1PAI/blob/master/ressources/rendu1/archi.png)
 
+[**Monter en compétence**](https://github.com/jecisc/M1PAI/blob/master/ressources/monter_competence)
+
 ## Rapports hebdomadaires
 
 - [Séance 1: Création du groupe](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-1)
