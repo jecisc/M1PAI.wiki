@@ -13,7 +13,7 @@ Ce projet mené est mené par 4 étudiants:
 
 ## Ressources
 
-[**Cahier des charges** ](https://docs.google.com/document/d/1W6aI_wJUDrf2tDQTiWAicjd1UCLyYPB5OsbMooYN9Ug)
+
 
 [**Dossier de spécifications**](https://docs.google.com/document/d/1PtqKc91I-Lz1WAALd6UIUO_30acu73gmZIdMyOuzP94)
 
@@ -40,5 +40,5 @@ Ce projet mené est mené par 4 étudiants:
 
 ## Documentation
 
-TODO
+[**Cahier des charges** ](https://docs.google.com/document/d/1W6aI_wJUDrf2tDQTiWAicjd1UCLyYPB5OsbMooYN9Ug)
 
