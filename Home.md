@@ -40,5 +40,10 @@ Ce projet mené est mené par 4 étudiants:
 
 ## Documentation
 
+TODO
+
+## Ressources personnelles
+
 [**Monter en compétence**](https://github.com/jecisc/M1PAI/wiki/Monter-comp%C3%A9tence)
 
+[**Apprendre à gérer la bdd avec Intellij**](https://github.com/jecisc/M1PAI/wiki/G%C3%A9rer-la-BDD%C2%A0avec-Intellij)
