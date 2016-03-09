@@ -9,3 +9,4 @@ Voici les tâches effectuées pendant la séance :
 - mise en place de l’architecture technique et de la BDD (plan)
 - validation de la maquette définitive (peu de maquettes, car nous avons l'envie que ce soit le plus simple et intuitif possible pour l'utilisateur).
 
+Pour la prochaine séance, il faut créerune présentation du projet en format PowerPoint.
