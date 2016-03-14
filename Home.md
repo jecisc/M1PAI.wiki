@@ -47,3 +47,5 @@ TODO
 [**Monter en compétence**](https://github.com/jecisc/M1PAI/wiki/Monter-comp%C3%A9tence)
 
 [**Apprendre à gérer la bdd avec Intellij**](https://github.com/jecisc/M1PAI/wiki/G%C3%A9rer-la-BDD%C2%A0avec-Intellij)
+
+[**Livres pour apprendre**](https://drive.google.com/folderview?id=0B_KDRvt7h6lYcmVuWDdQbEVpc1k&usp=sharing)
