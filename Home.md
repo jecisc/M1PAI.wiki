@@ -11,6 +11,8 @@ Ce projet mené est mené par 4 étudiants:
 - Vincent Margerin
 - Cyril Ferlicot
 
+Vous pouvez trouver les sources du front de l'application sur ce [**git**](https://github.com/jecisc/M1PAI_GUI)
+
 ## Ressources
 
 
