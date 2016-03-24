@@ -8,7 +8,7 @@
 `npm install bower`
 
 -Ouvrez un terminal dans WebStorm
-[chemin ./bin/bower] install bower.json (fichier de source dans le projet)
+[chemin ./bin/bower] `install bower.json` (fichier de source dans le projet)
 
 -Les sources doivent être visible dans le répertoire **bower_components**
 
