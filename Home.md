@@ -42,7 +42,7 @@ Vous pouvez trouver les sources du front de l'application sur ce [**git**](https
 
 ## Documentation
 
-TODO
+[**Importer les sources AngularJS dans le projet**](https://github.com/jecisc/M1PAI/wiki/Ajouter-les-sources-JS-dans-le-projet.)
 
 ## Ressources personnelles
 
