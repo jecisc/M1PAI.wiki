@@ -39,6 +39,12 @@ Vous pouvez trouver les sources du front de l'application sur ce [**git**](https
 - [Séance 2: Réflexion sur le projet](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-2)
 - [Séance 3: Cahier des charges](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-3)
 - [Séance 4: Dossier de spécifications](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-4)
+- [Séance 5: Découpage des modules et Gantt](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-5)
+- [Séance 6: Mise en place de l'architecture et validation des documents produits](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-6)
+- [Séance 7: Présentation des projets](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-7)
+- [Séance 8: Discussions sur les technologies](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-8)
+- [Séance 9: Découvertes des technologies, début de la montée en compétences](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-9)
+- [Séance 10: Montée en compétences](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance_10)
 
 ## Documentation
 
