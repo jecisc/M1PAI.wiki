@@ -48,10 +48,6 @@ Vous pouvez trouver les sources du front de l'application sur ce [**git**](https
 
 ## Documentation
 
-[**Importer les sources AngularJS dans le projet**](https://github.com/jecisc/M1PAI/wiki/Ajouter-les-sources-JS-dans-le-projet.)
-
-[**Impoter les dépendances Java dans le projet**](https://github.com/jecisc/M1PAI/wiki/Importer-les-d%C3%A9pendences-Java-dans-la-projet)
-
 ## Ressources personnelles
 
 [**Monter en compétence**](https://github.com/jecisc/M1PAI/wiki/Monter-comp%C3%A9tence)
@@ -59,3 +55,8 @@ Vous pouvez trouver les sources du front de l'application sur ce [**git**](https
 [**Apprendre à gérer la bdd avec Intellij**](https://github.com/jecisc/M1PAI/wiki/G%C3%A9rer-la-BDD%C2%A0avec-Intellij)
 
 [**Livres pour apprendre**](https://drive.google.com/folderview?id=0B_KDRvt7h6lYcmVuWDdQbEVpc1k&usp=sharing)
+
+[**Importer les sources AngularJS dans le projet**](https://github.com/jecisc/M1PAI/wiki/Ajouter-les-sources-JS-dans-le-projet.)
+
+[**Impoter les dépendances Java dans le projet**](https://github.com/jecisc/M1PAI/wiki/Importer-les-d%C3%A9pendences-Java-dans-la-projet)
+
