@@ -8,4 +8,4 @@ Depuis IntelliJ:
 * clic-droit sur le projet
 * git --> create branch --> nommer et créer la branche
 * se déplacer jusque le répertoire du projet --> ouvrir Git Bash
-* cmd: "git push origin nom_de_la_branche"
+* cmd: `git push origin nom_de_la_branche`
