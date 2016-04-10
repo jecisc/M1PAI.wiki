@@ -1,9 +1,17 @@
-### Convention de nommage de la branche:
+##  Convention de nommage de la branche:
 LOTX_fonctionnalité
 
 Exemple: LOT1_connexion correspond à la branche du lot 1 pour la partie connexion.
 
-### Création de la branche
+
+## Création de la branche
+
+### Méthode 1
+
+git checkout -b nom_branch origin/nomBrancheOrigine
+
+### Méthode 2
+
 Depuis IntelliJ:
 * clic-droit sur le projet
 * git --> create branch --> nommer et créer la branche
