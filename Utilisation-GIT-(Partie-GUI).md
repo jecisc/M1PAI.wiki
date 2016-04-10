@@ -13,7 +13,7 @@ git checkout -b nom_branch origin/nomBrancheOrigine
 ### Méthode 2
 
 Depuis IntelliJ:
-* clic-droit sur le projet
+* clic-droit sur le projet (depuis branch master)
 * git --> create branch --> nommer et créer la branche
 
 Depuis l'explorateur de fichiers:
