@@ -49,6 +49,7 @@ Vous pouvez trouver les sources du front de l'application sur ce [**git**](https
 - [Séance 10: Montée en compétences](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance_10)
 
 ## Documentation
+[**Utilisation Git (partie GUI)**](https://github.com/jecisc/M1PAI/wiki/Utilisation-GIT-%28Partie-GUI%29)
 
 ## Ressources personnelles
 
