@@ -1,3 +1,21 @@
+## Utilisation classique de Git avec gestion de branches et sans fork
+
+Durant le projet nous allons utiliser Master comme branche stable du projet. Cette branche devrait toujours être stable et utilisable aussi bien du côté front que back.
+
+Les utilisateurs qui travaillent sur l'ajout de features devront travailler sur des branches. Les branches elles peuvent contenir des commits non stable et qui ne compilent pas. Un utilisateur est responsable de ses branches. Il est même recommandé de commiter tout changement fait lorsque l'on s'arrête au lieu de laisser les changements en local. 
+Deux possibilités pour savoir quand il faut merger la branche dans master.
+- Les autres personnes doivent travailler avec/en complément de la feature: dés que la branche est dans un état stable et utilisable sans rien casser, le branche doit être mergé.
+- Personne ne dépend du travail en cours, dans ce cas la branche peut aussi bien contenir une simple petite feature que un groupe de feature. Elle sera merge quand l'utilisateur le trouvera assez stable.
+
+Dans notre cas nous serons quasiment toujours dans le cas 1 puisque le projet est très très petit. Dans ce cas, il est important de merge les branches dés qu'elles sont dans un état stable.
+
+Une branche est destinée a être pour UNE feature et non plusieurs. Dés qu'une feature est finie et merge on crée une nouvelle branche pour une nouvelle feature. Ce n'est pas une branche pour un utilisateur. Chaque nom de branche doit expliciter la feature en développement.
+
+Un autre élément important est que l'on ne doit en aucun cas commiter de configurations locales sur master. Si une branche utilise une configuration local il faut discard le changement avant/pendant le merge. (Le mieux étant de laisser la configuration en locale et de ne jamais la commiter). 
+
+**A ne pas oublier:**
+On doit toujours penser a changer de branche AVANT de travailler. On doit toujours commencer a travailler sur la branche ou l'on va commiter.
+
 ##  Convention de nommage de la branche:
 LOTX_fonctionnalité
 
