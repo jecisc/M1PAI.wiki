@@ -49,7 +49,6 @@ Vous pouvez trouver les sources du front de l'application sur ce [**git**](https
 - [Séance 10: Montée en compétences](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance_10)
 
 ## Documentation
-[**Utilisation Git (partie GUI)**](https://github.com/jecisc/M1PAI/wiki/Utilisation-GIT-%28Partie-GUI%29)
 
 ## Ressources personnelles
 
@@ -62,4 +61,6 @@ Vous pouvez trouver les sources du front de l'application sur ce [**git**](https
 [**Importer les sources AngularJS dans le projet**](https://github.com/jecisc/M1PAI/wiki/Ajouter-les-sources-JS-dans-le-projet.)
 
 [**Impoter les dépendances Java dans le projet**](https://github.com/jecisc/M1PAI/wiki/Importer-les-d%C3%A9pendences-Java-dans-la-projet)
+
+[**Utilisation Git**](https://github.com/jecisc/M1PAI/wiki/Utilisation-GIT)
 
