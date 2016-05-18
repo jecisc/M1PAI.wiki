@@ -1,0 +1,8 @@
+# Séance 14 - 14 Avril
+
+Cyril:
+ - Comprendre mieux comment fonctionne l’envoie de mail en Java
+ - Ajout de dépendance Maven
+ - Lire les recommandation `Material Design` de Google
+ - Commencer le CSS de notre application
+ - Merger deux branches du front
