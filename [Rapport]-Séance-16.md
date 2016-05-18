@@ -1,4 +1,4 @@
-# Séance 17 - 28 Avril
+# Séance 16 - 28 Avril
 
 Cyril:
  - Nettoyer quelques erreurs qu'il y a eu après le merge de la branche de Vincent (configurations locales qui ont été mergées dans master)
