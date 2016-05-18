@@ -10,3 +10,7 @@ Cyril:
 - Adapter le front pour afficher les erreurs spécifiques
 - Merge de toutes les branches du front et du back (beaucoup de branches)
 - Bugs correction
+
+Vincent:
+ * Travail sur le back pour rechercher des amis par pagination et envoyer des demandes
+ * Travail sur la vue "Ajouter des amis".
