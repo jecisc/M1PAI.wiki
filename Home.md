@@ -47,6 +47,15 @@ Vous pouvez trouver les sources du front de l'application sur ce [**git**](https
 - [Séance 8: Discussions sur les technologies](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-8)
 - [Séance 9: Découvertes des technologies, début de la montée en compétences](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-9)
 - [Séance 10: Montée en compétences](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance_10)
+- [Séance 11: Installation des environnements de developpement](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-11)
+- [Séance 12: Débuter le code ](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-12)
+- [Séance 13: Prendre en main les langages](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-13)
+- [Séance 14: Code](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-14)
+- [Séance 15: Rendu lot 1](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-15)
+- [Séance 16: Stabilisation des master](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-16)
+- [Séance 17: Code](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-17)
+- [Séance 18: Code](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-18)
+- [Séance 19: Code](https://github.com/jecisc/M1PAI/wiki/[Rapport]-S%C3%A9ance-19)
 
 ## Documentation
 
