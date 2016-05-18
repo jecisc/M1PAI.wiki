@@ -6,3 +6,7 @@ Cyril:
  - Remplacer le faux lien de mot de passe oublier par un vrai
  - Refactoring de l'envois de mail pour le rendre générique
  - Création d'un service rest pour changer le mot de passe d'un utilisateur
+
+Vincent:
+ * Travail sur la vue "Gestion des amis" pour accepter ou refuser des demandes d'amis
+ * Révision du back pour accepter ou refuser correctement les demande d'amis
