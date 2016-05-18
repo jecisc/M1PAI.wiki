@@ -6,3 +6,6 @@ Cyril:
  - Améliorer les regex de validation de mot de passe et de mail
  - Supprimer la page de connexion et la fusionner avec la page home
  - Ajouter un lien de mot de passe oublié ne faisant rien pour le moment
+ 
+Vincent:
+ * Travail sur la vue "Gestion des amis" pour lister et supprimer les amis
