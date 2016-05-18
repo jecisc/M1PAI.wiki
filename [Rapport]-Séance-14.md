@@ -6,3 +6,6 @@ Cyril:
  - Lire les recommandation `Material Design` de Google
  - Commencer le CSS de notre application
  - Merger deux branches du front
+
+Vincent:
+ * Terminer implémentation de Spring Security
