@@ -5,7 +5,7 @@ Cyril:
  - Installer l'environnement de développement
 
 Vincent:
-  Gestion de l'inscription
-        Front: controller + service AngularJS
-        Back:  controller Spring Rest + UserManager + UserRepository
+  * Gestion de l'inscription
+       * Front: controller + service AngularJS
+       * Back:  controller Spring Rest + UserManager + UserRepository
 
