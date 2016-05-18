@@ -9,3 +9,4 @@ Cyril:
 
 Vincent:
  * Terminer implémentation de Spring Security
+ * Gestion de la connexion front et back 
