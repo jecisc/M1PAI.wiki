@@ -6,3 +6,7 @@ Cyril:
 
 Vincent:
  * Début implémentation Spring Security
+
+Téo : 
+ * Mise en place du style dans les pages du front 
+ * Suivi de gestion de projet
