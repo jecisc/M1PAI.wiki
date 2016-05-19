@@ -9,3 +9,7 @@ Cyril:
  
 Vincent:
  * Travail sur la vue "Gestion des amis" pour lister et supprimer les amis
+
+Téo: 
+ * Modification du profil (nom,prenom,mdp)
+ * synchronisation avec Vincent pour savoir comment récupérer les données et sous quelle formes elles doivent être renvoyés (pas le même formulaire d'envoie selon que l'utilisateur ai changé son mot de passe ou non)
