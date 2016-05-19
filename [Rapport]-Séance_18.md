@@ -14,3 +14,7 @@ Cyril:
 Vincent:
  * Travail sur le back pour rechercher des amis par pagination et envoyer des demandes
  * Travail sur la vue "Ajouter des amis".
+
+Téo:
+ * Mise en place du formulaire en 3 étapes pour la création d'un événement
+ * Voir avec Vincent comment envoyer les informations au back afin qu'il les récupère
