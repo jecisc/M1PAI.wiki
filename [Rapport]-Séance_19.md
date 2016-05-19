@@ -8,4 +8,8 @@ Cyril:
 
 Vincent:
  * Travail sur le front vue "Ajouter des amis" (utilisation d'un plugin ngTable)
+
+Aurélien
+ * Pop-in d'ajout des ressources
+ * Rapport d'avancement 
  
