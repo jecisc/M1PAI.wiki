@@ -1,14 +1,14 @@
 **Pendant la séance:**
-* Tour de table
-* Demandes d'aide spécifiques
-* 
+ * Tour de table
+ * Demandes d'aide spécifiques
+ * Création d'événements: bugfix sur la pop-in d'ajout de ressources + CSS étape 3
+ * CSS recherche d'amitiés
 
 # Séance 20 - 26 Mai
 
-Cyril
-
-Vincent
-
+Cyril & Vincent
+ * back gestion amitiés
+ * back création d'événement
 
 Aurélien & Téo
  * Front de création des événements complet
