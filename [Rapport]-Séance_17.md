@@ -10,3 +10,7 @@ Cyril:
 Vincent:
  * Travail sur la vue "Gestion des amis" pour accepter ou refuser des demandes d'amis
  * Révision du back pour accepter ou refuser correctement les demande d'amis
+
+Téo:
+ * Quelques modifications apportés sur la modification du profil (css majoritairement)
+ * Création de la vue permettant de créer des evenements
