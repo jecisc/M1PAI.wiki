@@ -10,3 +10,8 @@ Cyril:
 Vincent:
  * Travail sur le back pour la gestion des amis (lister, ajouter, supprimer)
  * Travail avec Téo sur l'affichage du profil
+
+Téo : 
+ * Affichage du profil grâce a une requete vers le back
+ * Il a fallu voir avec Vincent les adresses de communication pour récuperer les infos
+ * Vue modification du profil 
