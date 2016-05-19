@@ -13,4 +13,5 @@ Vincent:
 
 Téo:
  * Quelques modifications apportés sur la modification du profil (css majoritairement)
- * Création de la vue permettant de créer des evenements
+ * Création de la vue permettant de créer des événements
+ * Attente du merge sur le master pour récupérer du code dont j'aurais besoin que Vincent a deja effectué.
