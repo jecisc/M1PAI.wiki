@@ -10,3 +10,7 @@ Cyril:
 Vincent:
  * Terminer implémentation de Spring Security
  * Gestion de la connexion front et back 
+
+Téo : 
+ * Comment récupérer les données du profil pour les afficher ?
+ * Parler avec Vincent du profil
