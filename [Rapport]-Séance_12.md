@@ -8,4 +8,6 @@ Cyril:
 
 Téo : 
 
+  * Installation bower pour front
+  * Installation dépendances Maven pour le back
   * Création de la page d'accueil en mode hors connexion (front)
