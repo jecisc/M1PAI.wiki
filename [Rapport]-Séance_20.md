@@ -20,3 +20,4 @@ Aurélien & Téo
 
 Cyril:
  - Commencer à implémenter le back des événements 
+ - Update la BDD pour être plus facile à gérer
