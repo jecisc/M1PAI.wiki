@@ -11,3 +11,8 @@ Cyril
 Aurélien & Téo
  * Conversion de la pop-in d'ajout de ressources en Angular
  * Template de la visualisation d'un événement spécifique
+
+## Fait
+
+Cyril:
+ * Commencer le back des ressources (Besoin pour les événements)
