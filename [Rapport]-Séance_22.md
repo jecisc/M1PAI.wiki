@@ -1,4 +1,4 @@
-Pendant la séance## 
+## Pendant la séance
 
 Téo & Aurélien
 * Angularisation du contenu de la modale de ressource (fait)
@@ -26,3 +26,8 @@ Aurélien
 * Jouer le cahier de tests
 * Vérifier la cohérence dèvs / DSF
 * PP Soutenance
+
+#Fait
+
+Cyril
+ * création de services rests pour permettre la visualisation d'événements. (Liste des évenements, participants à un événement, ressources d'un événement...)
