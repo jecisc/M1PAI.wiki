@@ -39,6 +39,8 @@ Vous pouvez trouver les sources du front de l'application sur ce [**git**](https
 
 [**Guide d'utilisateur**](https://drive.google.com/open?id=1j2XNxs_apEuHHuQU4st7BXJ5rryJuvrUjvFg_R-bWA4)
 
+[**Bilan du projet**](https://drive.google.com/open?id=1LX55HhIvMhBtnHOAZBsnpzHSUaOl2gIrNX4RBNSoFKg)
+
 ## Rapports hebdomadaires
 
 - [Séance 1: Création du groupe](https://github.com/jecisc/M1PAI/wiki/%5BRapport%5D-S%C3%A9ance-1)
